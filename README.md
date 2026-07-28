@@ -1,36 +1,83 @@
-## Hi there 👋 I'm Devdas Bhutiya
+# Hi there 👋 I'm Devdas Bhutiya
 
-🚀 **Full Stack & Mobile App Developer**  
-💻 Passionate about building scalable, real-world applications  
-📱 Android • 🌐 Web • 🔥 Firebase • 🤖 AI
+### Founder @ Aashray • Computer Engineering Student • Software Developer
 
-I’ve been fascinated by computers from an early age, and that curiosity turned into a love for coding. I enjoy turning ideas into functional, clean, and efficient applications—whether it’s a mobile app or a full-stack web solution.
+I'm passionate about building technology that solves real-world problems.
 
-### 🔭 What I’m working on
-- Android apps using **Kotlin & Firebase**
-- Full-stack projects with modern web technologies
-- Scalable app architectures and clean UI/UX
+Currently, I'm building **Aashray**—a technology platform focused on empowering NGOs, trusts, and social impact organizations through modern, scalable software. My goal is to help organizations spend less time managing operations and more time creating meaningful impact.
 
-### 🌱 Currently learning
-- Advanced **Android architecture**
-- **AI integration** in mobile & web apps
-- Performance optimization & best practices
-
-### 👯 Looking to collaborate on
-- Android & Full-Stack projects  
-- Open-source contributions  
-- Startup or product-based ideas
-
-### 💬 Ask me about
-- Android Development (Kotlin)
-- Firebase (Auth, Firestore, Realtime DB)
-- App architecture & project ideas
-
-### 📫 How to reach me
-- GitHub: **@devdasbhutiya**
-- LinkedIn: **http://linkedin.com/in/devdasbhutiya**
-
-### ⚡ Fun fact
-When I’m not coding, I enjoy gaming 🎮, watching Netflix 🎬, or playing **badminton 🏸** and **cricket 🏏**.
+I enjoy designing products from the ground up, turning ideas into reliable software, and continuously learning how to build products that people genuinely love to use.
 
 ---
+
+## 🚀 Currently Building
+
+### 🏢 Aashray
+Building digital infrastructure for NGOs and social impact organizations.
+
+Current focus:
+- 📱 Mobile-first ERP
+- 💰 Donation Management
+- 👥 Beneficiary & Resident Management
+- 📊 Operations Dashboard
+- 📄 Automated Document Generation
+- 🔐 Secure Multi-Organization Architecture
+
+---
+
+## 💻 Tech Stack
+
+**Mobile**
+- Flutter
+- Kotlin
+
+**Backend**
+- Supabase
+- Firebase
+- PostgreSQL
+
+**Frontend**
+- Flutter
+- React (Learning)
+- Next.js (Learning)
+
+**Tools**
+- Git & GitHub
+- Figma
+- REST APIs
+- Postman
+
+---
+
+## 🌱 Currently Learning
+
+- Product Engineering
+- System Design
+- Scalable SaaS Architecture
+- AI Integration
+- Startup & Product Strategy
+
+---
+
+## 🎯 Interested In
+
+- Building impactful products
+- SaaS Platforms
+- Android & Cross-platform Development
+- AI-powered Applications
+- Open Source
+- Entrepreneurship
+
+---
+
+## 🤝 Let's Connect
+
+💼 LinkedIn  
+https://linkedin.com/in/devdasbhutiya
+
+🌐 Building
+**Aashray**
+
+---
+
+> **"Building technology that helps organizations focus less on administration and more on creating impact."**
